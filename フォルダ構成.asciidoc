@@ -1,0 +1,11 @@
+アップファイルメモ
+
+index.html（トップページ用html）
+common
+-css
+-images
+-js
+-scss
+wp_theme
+-oedo
+--common（直下のフォルダ内容と同一）
